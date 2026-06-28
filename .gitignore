@@ -38,3 +38,11 @@ out/
 
 ### Mac ###
 .DS_Store
+
+### Logs ###
+*.log
+logs/
+
+# Environment variables
+.env
+.env.*
